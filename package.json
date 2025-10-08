@@ -1,0 +1,19 @@
+{
+  "name": "rt-face-detection-viewer-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --project tsconfig.json && esbuild viewer.ts --bundle --outfile=dist/viewer.js --format=esm --sourcemap",
+    "dev": "esbuild viewer.ts --bundle --outfile=dist/viewer.js --format=esm --sourcemap --servedir=. --watch",
+    "start": "npx http-server . -c-1 -p 5173"
+  },
+  "devDependencies": {
+    "esbuild": "^0.23.1",
+    "typescript": "^5.4.5",
+    "@types/node": "^22.7.4",
+    "http-server": "^14.1.1"
+  }
+}
+
+
