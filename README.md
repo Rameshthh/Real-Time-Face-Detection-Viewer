@@ -68,3 +68,6 @@ Then open `http://localhost:5173/`.
 
 ## License
 MIT
+
+Project Live Link
+https://v0-real-time-face-detection-viewer-theta.vercel.app/
